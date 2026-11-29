@@ -1,10 +1,12 @@
 {
   "manifest_version": 3,
   "name": "ChatGPT Local Bridge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "permissions": [
     "nativeMessaging",
-    "sidePanel"
+    "sidePanel",
+    "clipboardRead",
+    "clipboardWrite"
   ],
   "action": {
     "default_title": "Local Bridge"
